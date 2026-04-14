@@ -34,10 +34,17 @@ read the contents of README.md
 ## 3. Bash tool (needs approval → ApprovalBar)
 
 ```
-run ls -la in this directory
+run this command: npm init -y
 ```
 
-**Expected**: ApprovalBar pops up showing `! Bash` with `$ ls -la` command. Allow/Deny/Always buttons visible. ⌘⇧A to approve, ⌘⇧D to deny.
+> **Note**: Claude Code auto-approves safe read-only commands (ls, cat, git status, etc.) internally without firing PermissionRequest. Use commands that modify state to trigger the ApprovalBar.
+
+**Expected**: ApprovalBar pops up showing `! Bash` with `$ npm init -y` command. Allow/Deny/Always buttons visible. ⌘⇧A to approve, ⌘⇧D to deny.
+
+Other commands that trigger approval:
+- `run curl -o test.html https://example.com`
+- `run npm install express`
+- `run touch /tmp/codebubble-test-marker`
 
 ---
 
