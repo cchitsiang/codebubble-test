@@ -48,17 +48,7 @@ Other commands that trigger approval:
 
 ---
 
-## 4. Write tool (needs approval)
-
-```
-create a file called hello.txt with the content "Hello from CodeBubble test"
-```
-
-**Expected**: ApprovalBar showing `! Write` with file path.
-
----
-
-## 5. Edit tool (needs approval)
+## 4. Edit tool (needs approval)
 
 ```
 add a new line "## License" at the end of README.md
@@ -68,7 +58,7 @@ add a new line "## License" at the end of README.md
 
 ---
 
-## 6. Grep tool (auto-approved → Working)
+## 5. Grep tool (auto-approved → Working)
 
 ```
 search for the word "test" in all files
@@ -78,7 +68,7 @@ search for the word "test" in all files
 
 ---
 
-## 7. AskUserQuestion (QuestionBar with options)
+## 6. AskUserQuestion (QuestionBar with options)
 
 ```
 I want to set up a new project. Ask me what programming language I want to use, with options: Python, TypeScript, Go, Rust
@@ -88,7 +78,7 @@ I want to set up a new project. Ask me what programming language I want to use, 
 
 ---
 
-## 8. Long-running Bash (sustained Working state)
+## 7. Long-running Bash (sustained Working state)
 
 ```
 run sleep 30 && echo done
@@ -98,7 +88,7 @@ run sleep 30 && echo done
 
 ---
 
-## 9. Multiple tools in sequence (rapid transitions)
+## 8. Multiple tools in sequence (rapid transitions)
 
 ```
 read README.md, then create a file called test.txt with today's date, then list all files
@@ -108,7 +98,7 @@ read README.md, then create a file called test.txt with today's date, then list 
 
 ---
 
-## 10. Git branch detection
+## 9. Git branch detection
 
 ```
 what branch am I on?
@@ -118,7 +108,7 @@ what branch am I on?
 
 ---
 
-## 11. Debug/fix flow (multiple Edit approvals)
+## 10. Debug/fix flow (multiple Edit approvals)
 
 ```
 fix all the bugs in src/buggy.js
@@ -128,7 +118,7 @@ fix all the bugs in src/buggy.js
 
 ---
 
-## 12. Bypass permission mode
+## 11. Bypass permission mode
 
 Start a new Claude session with bypass:
 
@@ -146,7 +136,7 @@ run echo "hello" && ls -la && cat README.md
 
 ---
 
-## 13. Free-text question (QuestionBar with text input)
+## 12. Free-text question (QuestionBar with text input)
 
 ```
 ask me what my name is, don't provide options
@@ -156,7 +146,7 @@ ask me what my name is, don't provide options
 
 ---
 
-## 14. Idle session (no activity)
+## 13. Idle session (no activity)
 
 Just leave Claude sitting at the prompt without typing anything.
 
@@ -164,7 +154,7 @@ Just leave Claude sitting at the prompt without typing anything.
 
 ---
 
-## 15. Session card tap (expand last message)
+## 14. Session card tap (expand last message)
 
 After any completed exchange, hover the panel and tap a session card.
 
@@ -172,7 +162,7 @@ After any completed exchange, hover the panel and tap a session card.
 
 ---
 
-## 16. Terminal jump
+## 15. Terminal jump
 
 Click the terminal icon (⌨) on any session card.
 
@@ -180,7 +170,7 @@ Click the terminal icon (⌨) on any session card.
 
 ---
 
-## 17. Completion card auto-dismiss
+## 16. Completion card auto-dismiss
 
 After a quick prompt like `what is 2 + 2?`, wait for the completion card.
 
@@ -188,7 +178,7 @@ After a quick prompt like `what is 2 + 2?`, wait for the completion card.
 
 ---
 
-## 18. Multiple sessions
+## 17. Multiple sessions
 
 Open Claude in two different terminal tabs/windows in this repo.
 
